@@ -1,1 +1,1 @@
-![](https://github.com/Alexey152000/Alexey/blob/master/rQR-WPqkwkE.jpg)![](https://github.com/Alexey152000/Alexey/blob/master/9VhdMZc5PR8.jpg)![](https://github.com/Alexey152000/Alexey/blob/master/rQR-WPqkwkE.jpg)![](https://github.com/Alexey152000/Alexey/blob/master/UML.jpg)
+(https://github.com/Alexey152000/Alexey/blob/master/9VhdMZc5PR8.jpg)![](https://github.com/Alexey152000/Alexey/blob/master/rQR-WPqkwkE.jpg)![](https://github.com/Alexey152000/Alexey/blob/master/UML.jpg)
