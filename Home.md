@@ -1,1 +1,1 @@
-Добро пожаловать на сайт Alexey152000 wiki!
+Welcome to the Alexey152000 wiki!
