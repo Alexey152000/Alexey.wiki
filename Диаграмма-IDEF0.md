@@ -1,1 +1,5 @@
-.
+![](https://github.com/Alexey152000/Alexey/blob/master/IDEF0-1.jpg)
+![](https://github.com/Alexey152000/Alexey/blob/master/IDEF0-2.jpg)
+![](https://github.com/Alexey152000/Alexey/blob/master/IDEF0-3.jpg)
+![](https://github.com/Alexey152000/Alexey/blob/master/IDEF0-4.jpg)
+![](https://github.com/Alexey152000/Alexey/blob/master/IDEF0-5.jpg)
